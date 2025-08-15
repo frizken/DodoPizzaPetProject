@@ -6,25 +6,45 @@
 	objectVersion = 77;
 	objects = {
 
+/* Begin PBXContainerItemProxy section */
+		5465F4572DE0FBD700010601 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 54C6A3EC2D85F02D00494AC3 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 54C6A3F32D85F02D00494AC3;
+			remoteInfo = DodoPizzaProject;
+		};
+/* End PBXContainerItemProxy section */
+
 /* Begin PBXFileReference section */
+		0A2B448B9A6D91566685CE1B /* Pods-DodoPizzaProject-DodoPizzaProjectUITests.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-DodoPizzaProject-DodoPizzaProjectUITests.release.xcconfig"; path = "Target Support Files/Pods-DodoPizzaProject-DodoPizzaProjectUITests/Pods-DodoPizzaProject-DodoPizzaProjectUITests.release.xcconfig"; sourceTree = "<group>"; };
+		5465F4512DE0FBD700010601 /* DodoPizzaProjectUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = DodoPizzaProjectUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
 		54C6A3F42D85F02D00494AC3 /* DodoPizzaProject.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = DodoPizzaProject.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		8A6ABE2C520F1836264ADD4F /* Pods-DodoPizzaProject-DodoPizzaProjectUITests.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-DodoPizzaProject-DodoPizzaProjectUITests.debug.xcconfig"; path = "Target Support Files/Pods-DodoPizzaProject-DodoPizzaProjectUITests/Pods-DodoPizzaProject-DodoPizzaProjectUITests.debug.xcconfig"; sourceTree = "<group>"; };
+		AF311F8FF8D1A2FD57BC6079 /* Pods-DodoPizzaProject.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-DodoPizzaProject.release.xcconfig"; path = "Target Support Files/Pods-DodoPizzaProject/Pods-DodoPizzaProject.release.xcconfig"; sourceTree = "<group>"; };
+		C3FC6EB05F96711E449B5CD2 /* Pods-DodoPizzaProject.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-DodoPizzaProject.debug.xcconfig"; path = "Target Support Files/Pods-DodoPizzaProject/Pods-DodoPizzaProject.debug.xcconfig"; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXFileSystemSynchronizedBuildFileExceptionSet section */
-		54C6A4062D85F02F00494AC3 /* Exceptions for "DodoPizzaProject" folder in "DodoPizzaProject" target */ = {
+		54FF9D602E16BE3B00246F3F /* Exceptions for "DodoPizzaProject" folder in "DodoPizzaProjectUITests" target */ = {
 			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
 			membershipExceptions = (
-				Info.plist,
+				"GoogleService-Info.plist",
 			);
-			target = 54C6A3F32D85F02D00494AC3 /* DodoPizzaProject */;
+			target = 5465F4502DE0FBD700010601 /* DodoPizzaProjectUITests */;
 		};
 /* End PBXFileSystemSynchronizedBuildFileExceptionSet section */
 
 /* Begin PBXFileSystemSynchronizedRootGroup section */
+		5465F4522DE0FBD700010601 /* DodoPizzaProjectUITests */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = DodoPizzaProjectUITests;
+			sourceTree = "<group>";
+		};
 		54C6A3F62D85F02D00494AC3 /* DodoPizzaProject */ = {
 			isa = PBXFileSystemSynchronizedRootGroup;
 			exceptions = (
-				54C6A4062D85F02F00494AC3 /* Exceptions for "DodoPizzaProject" folder in "DodoPizzaProject" target */,
+				54FF9D602E16BE3B00246F3F /* Exceptions for "DodoPizzaProject" folder in "DodoPizzaProjectUITests" target */,
 			);
 			path = DodoPizzaProject;
 			sourceTree = "<group>";
@@ -32,6 +52,13 @@
 /* End PBXFileSystemSynchronizedRootGroup section */
 
 /* Begin PBXFrameworksBuildPhase section */
+		5465F44E2DE0FBD700010601 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
 		54C6A3F12D85F02D00494AC3 /* Frameworks */ = {
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
@@ -46,7 +73,9 @@
 			isa = PBXGroup;
 			children = (
 				54C6A3F62D85F02D00494AC3 /* DodoPizzaProject */,
+				5465F4522DE0FBD700010601 /* DodoPizzaProjectUITests */,
 				54C6A3F52D85F02D00494AC3 /* Products */,
+				5CF11A8BBA3E061CAB51A451 /* Pods */,
 			);
 			sourceTree = "<group>";
 		};
@@ -54,17 +83,52 @@
 			isa = PBXGroup;
 			children = (
 				54C6A3F42D85F02D00494AC3 /* DodoPizzaProject.app */,
+				5465F4512DE0FBD700010601 /* DodoPizzaProjectUITests.xctest */,
 			);
 			name = Products;
+			sourceTree = "<group>";
+		};
+		5CF11A8BBA3E061CAB51A451 /* Pods */ = {
+			isa = PBXGroup;
+			children = (
+				C3FC6EB05F96711E449B5CD2 /* Pods-DodoPizzaProject.debug.xcconfig */,
+				AF311F8FF8D1A2FD57BC6079 /* Pods-DodoPizzaProject.release.xcconfig */,
+				8A6ABE2C520F1836264ADD4F /* Pods-DodoPizzaProject-DodoPizzaProjectUITests.debug.xcconfig */,
+				0A2B448B9A6D91566685CE1B /* Pods-DodoPizzaProject-DodoPizzaProjectUITests.release.xcconfig */,
+			);
+			path = Pods;
 			sourceTree = "<group>";
 		};
 /* End PBXGroup section */
 
 /* Begin PBXNativeTarget section */
+		5465F4502DE0FBD700010601 /* DodoPizzaProjectUITests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 5465F4592DE0FBD700010601 /* Build configuration list for PBXNativeTarget "DodoPizzaProjectUITests" */;
+			buildPhases = (
+				A3E19B999053EAD62772E9BE /* [CP] Check Pods Manifest.lock */,
+				5465F44D2DE0FBD700010601 /* Sources */,
+				5465F44E2DE0FBD700010601 /* Frameworks */,
+				5465F44F2DE0FBD700010601 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				5465F4582DE0FBD700010601 /* PBXTargetDependency */,
+			);
+			fileSystemSynchronizedGroups = (
+				5465F4522DE0FBD700010601 /* DodoPizzaProjectUITests */,
+			);
+			name = DodoPizzaProjectUITests;
+			productName = DodoPizzaProjectUITests;
+			productReference = 5465F4512DE0FBD700010601 /* DodoPizzaProjectUITests.xctest */;
+			productType = "com.apple.product-type.bundle.ui-testing";
+		};
 		54C6A3F32D85F02D00494AC3 /* DodoPizzaProject */ = {
 			isa = PBXNativeTarget;
 			buildConfigurationList = 54C6A4072D85F02F00494AC3 /* Build configuration list for PBXNativeTarget "DodoPizzaProject" */;
 			buildPhases = (
+				F05179505FF4B7A9FA163E7C /* [CP] Check Pods Manifest.lock */,
 				54C6A3F02D85F02D00494AC3 /* Sources */,
 				54C6A3F12D85F02D00494AC3 /* Frameworks */,
 				54C6A3F22D85F02D00494AC3 /* Resources */,
@@ -77,8 +141,6 @@
 				54C6A3F62D85F02D00494AC3 /* DodoPizzaProject */,
 			);
 			name = DodoPizzaProject;
-			packageProductDependencies = (
-			);
 			productName = DodoPizzaProject;
 			productReference = 54C6A3F42D85F02D00494AC3 /* DodoPizzaProject.app */;
 			productType = "com.apple.product-type.application";
@@ -93,6 +155,10 @@
 				LastSwiftUpdateCheck = 1620;
 				LastUpgradeCheck = 1620;
 				TargetAttributes = {
+					5465F4502DE0FBD700010601 = {
+						CreatedOnToolsVersion = 16.2;
+						TestTargetID = 54C6A3F32D85F02D00494AC3;
+					};
 					54C6A3F32D85F02D00494AC3 = {
 						CreatedOnToolsVersion = 16.2;
 					};
@@ -113,11 +179,19 @@
 			projectRoot = "";
 			targets = (
 				54C6A3F32D85F02D00494AC3 /* DodoPizzaProject */,
+				5465F4502DE0FBD700010601 /* DodoPizzaProjectUITests */,
 			);
 		};
 /* End PBXProject section */
 
 /* Begin PBXResourcesBuildPhase section */
+		5465F44F2DE0FBD700010601 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
 		54C6A3F22D85F02D00494AC3 /* Resources */ = {
 			isa = PBXResourcesBuildPhase;
 			buildActionMask = 2147483647;
@@ -127,7 +201,61 @@
 		};
 /* End PBXResourcesBuildPhase section */
 
+/* Begin PBXShellScriptBuildPhase section */
+		A3E19B999053EAD62772E9BE /* [CP] Check Pods Manifest.lock */ = {
+			isa = PBXShellScriptBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputFileListPaths = (
+			);
+			inputPaths = (
+				"${PODS_PODFILE_DIR_PATH}/Podfile.lock",
+				"${PODS_ROOT}/Manifest.lock",
+			);
+			name = "[CP] Check Pods Manifest.lock";
+			outputFileListPaths = (
+			);
+			outputPaths = (
+				"$(DERIVED_FILE_DIR)/Pods-DodoPizzaProject-DodoPizzaProjectUITests-checkManifestLockResult.txt",
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "diff \"${PODS_PODFILE_DIR_PATH}/Podfile.lock\" \"${PODS_ROOT}/Manifest.lock\" > /dev/null\nif [ $? != 0 ] ; then\n    # print error to STDERR\n    echo \"error: The sandbox is not in sync with the Podfile.lock. Run 'pod install' or update your CocoaPods installation.\" >&2\n    exit 1\nfi\n# This output is used by Xcode 'outputs' to avoid re-running this script phase.\necho \"SUCCESS\" > \"${SCRIPT_OUTPUT_FILE_0}\"\n";
+			showEnvVarsInLog = 0;
+		};
+		F05179505FF4B7A9FA163E7C /* [CP] Check Pods Manifest.lock */ = {
+			isa = PBXShellScriptBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputFileListPaths = (
+			);
+			inputPaths = (
+				"${PODS_PODFILE_DIR_PATH}/Podfile.lock",
+				"${PODS_ROOT}/Manifest.lock",
+			);
+			name = "[CP] Check Pods Manifest.lock";
+			outputFileListPaths = (
+			);
+			outputPaths = (
+				"$(DERIVED_FILE_DIR)/Pods-DodoPizzaProject-checkManifestLockResult.txt",
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "diff \"${PODS_PODFILE_DIR_PATH}/Podfile.lock\" \"${PODS_ROOT}/Manifest.lock\" > /dev/null\nif [ $? != 0 ] ; then\n    # print error to STDERR\n    echo \"error: The sandbox is not in sync with the Podfile.lock. Run 'pod install' or update your CocoaPods installation.\" >&2\n    exit 1\nfi\n# This output is used by Xcode 'outputs' to avoid re-running this script phase.\necho \"SUCCESS\" > \"${SCRIPT_OUTPUT_FILE_0}\"\n";
+			showEnvVarsInLog = 0;
+		};
+/* End PBXShellScriptBuildPhase section */
+
 /* Begin PBXSourcesBuildPhase section */
+		5465F44D2DE0FBD700010601 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
 		54C6A3F02D85F02D00494AC3 /* Sources */ = {
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
@@ -137,9 +265,54 @@
 		};
 /* End PBXSourcesBuildPhase section */
 
+/* Begin PBXTargetDependency section */
+		5465F4582DE0FBD700010601 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 54C6A3F32D85F02D00494AC3 /* DodoPizzaProject */;
+			targetProxy = 5465F4572DE0FBD700010601 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
 /* Begin XCBuildConfiguration section */
+		5465F45A2DE0FBD700010601 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 8A6ABE2C520F1836264ADD4F /* Pods-DodoPizzaProject-DodoPizzaProjectUITests.debug.xcconfig */;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 98L7VJ3QRX;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = projectmy.DodoPizzaProjectUITests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = DodoPizzaProject;
+			};
+			name = Debug;
+		};
+		5465F45B2DE0FBD700010601 /* Release */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 0A2B448B9A6D91566685CE1B /* Pods-DodoPizzaProject-DodoPizzaProjectUITests.release.xcconfig */;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 98L7VJ3QRX;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = projectmy.DodoPizzaProjectUITests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = DodoPizzaProject;
+			};
+			name = Release;
+		};
 		54C6A4082D85F02F00494AC3 /* Debug */ = {
 			isa = XCBuildConfiguration;
+			baseConfigurationReference = C3FC6EB05F96711E449B5CD2 /* Pods-DodoPizzaProject.debug.xcconfig */;
 			buildSettings = {
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
 				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
@@ -147,7 +320,7 @@
 				CURRENT_PROJECT_VERSION = 1;
 				DEVELOPMENT_TEAM = 98L7VJ3QRX;
 				GENERATE_INFOPLIST_FILE = YES;
-				INFOPLIST_FILE = DodoPizzaProject/Info.plist;
+				INFOPLIST_FILE = DodoPizzaProject/Resources/Info1.plist;
 				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
 				INFOPLIST_KEY_UILaunchStoryboardName = LaunchScreen;
 				INFOPLIST_KEY_UIMainStoryboardFile = Main;
@@ -168,6 +341,7 @@
 		};
 		54C6A4092D85F02F00494AC3 /* Release */ = {
 			isa = XCBuildConfiguration;
+			baseConfigurationReference = AF311F8FF8D1A2FD57BC6079 /* Pods-DodoPizzaProject.release.xcconfig */;
 			buildSettings = {
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
 				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
@@ -175,7 +349,7 @@
 				CURRENT_PROJECT_VERSION = 1;
 				DEVELOPMENT_TEAM = 98L7VJ3QRX;
 				GENERATE_INFOPLIST_FILE = YES;
-				INFOPLIST_FILE = DodoPizzaProject/Info.plist;
+				INFOPLIST_FILE = DodoPizzaProject/Resources/Info1.plist;
 				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
 				INFOPLIST_KEY_UILaunchStoryboardName = LaunchScreen;
 				INFOPLIST_KEY_UIMainStoryboardFile = Main;
@@ -231,7 +405,7 @@
 				DEBUG_INFORMATION_FORMAT = dwarf;
 				ENABLE_STRICT_OBJC_MSGSEND = YES;
 				ENABLE_TESTABILITY = YES;
-				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = NO;
 				GCC_C_LANGUAGE_STANDARD = gnu17;
 				GCC_DYNAMIC_NO_PIC = NO;
 				GCC_NO_COMMON_BLOCKS = YES;
@@ -294,7 +468,7 @@
 				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
 				ENABLE_NS_ASSERTIONS = NO;
 				ENABLE_STRICT_OBJC_MSGSEND = YES;
-				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = NO;
 				GCC_C_LANGUAGE_STANDARD = gnu17;
 				GCC_NO_COMMON_BLOCKS = YES;
 				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
@@ -316,6 +490,15 @@
 /* End XCBuildConfiguration section */
 
 /* Begin XCConfigurationList section */
+		5465F4592DE0FBD700010601 /* Build configuration list for PBXNativeTarget "DodoPizzaProjectUITests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				5465F45A2DE0FBD700010601 /* Debug */,
+				5465F45B2DE0FBD700010601 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
 		54C6A3EF2D85F02D00494AC3 /* Build configuration list for PBXProject "DodoPizzaProject" */ = {
 			isa = XCConfigurationList;
 			buildConfigurations = (
